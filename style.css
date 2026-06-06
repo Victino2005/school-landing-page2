@@ -1,0 +1,100 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image:
+  linear-gradient(
+    rgba(0, 0, 0, 0.3),
+    rgba(0, 0, 0, 0.3)),
+   url("./camilo-botia-k4vFDPJoDZk-unsplash.jpg");
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+   height: 100vh;
+   font-family: "Barlow Semi Condensed", sans-serif;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+header {
+  width: 100%;
+  background-color: rgba(15, 15, 15, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-items: center;
+  position:fixed;
+  top: 0;
+  left: 0;
+  padding-inline: 20px;
+  padding-block: 10px;
+  color: rgb(220, 166, 28);
+}
+
+.icon-area {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.icon-area .icon {
+  font-size: 1.5rem;
+}
+
+.icon-area h1 {
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+h2 {
+font-weight: 800;
+letter-spacing: 5px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-inline-start: 15px;
+  color: rgb(220, 166, 28);
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color:rgb(242, 220, 166);
+}
+
+.login-section {
+  width: min(100%, 600px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(70, 70, 70, 0.5);
+  color: rgb(220, 166, 28);
+}
+
+.input-group {
+  margin-block-end: 5px;
+  font-weight: 700;
+}
+
+input {
+  padding-block: 5px;
+  border: none;
+  background-color:rgba(17, 17, 17, 0.5);
+  color: white;
+  border: none;
+}
+
+.about-section  {
+  color: white;
+  width: min(100%, 800px);
+  text-align: center;
+  height: auto;
+}
